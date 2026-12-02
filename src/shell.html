@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0a09">
+<title>Часовая башня — помощник рассказчика</title>
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <div class="brand"><b>🩸</b> Часовая башня <span class="en">помощник рассказчика</span></div>
+    <span class="phase-pill" id="phase"></span>
+    <button class="hbtn big" data-a="cardOpen" title="Показать карточку игроку">🃏</button>
+    <button class="hbtn big" data-a="shield" title="Скрыть экран">🙈</button>
+  </div>
+  <nav id="nav"></nav>
+</header>
+<main id="main"></main>
+<div id="modal" hidden></div>
+<div id="show" hidden></div>
+<div id="shield" hidden><div style="font-size:64px">🕯️</div><div style="font-family:Georgia,serif;font-size:24px">Экран скрыт</div><button class="btn" data-a="unshield" style="padding:12px 22px">Вернуть</button></div>
+<div id="toast"></div>
+<div id="print-area"></div>
+<script>
+/*JS*/
+boot();
+</script>
+</body>
+</html>
